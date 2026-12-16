@@ -66,7 +66,7 @@
     "@types/yauzl-promise": "2.1.0",
     "@vercel-internals/tsconfig": "workspace:*",
     "typescript": "5.9.3",
-    "vite": "6.4.3",
+    "vite": "6.4.6",
     "vitest": "4.1.10"
   }
 }
