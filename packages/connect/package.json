@@ -99,7 +99,7 @@
     "@modelcontextprotocol/sdk": "1.29.0",
     "@tanstack/ai-mcp": "0.3.10",
     "ai": "7.0.26",
-    "better-auth": "1.5.5",
+    "better-auth": "1.7.16",
     "eve": "0.39.1",
     "jose5": "npm:jose@5.9.6",
     "typescript": "^5"
