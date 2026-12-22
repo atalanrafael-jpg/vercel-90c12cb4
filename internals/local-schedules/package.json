@@ -16,7 +16,7 @@
     "type-check": "tsc --noEmit -p tsconfig.test.json"
   },
   "dependencies": {
-    "cron-parser": "5.4.0",
+    "cron-parser": "5.10.1",
     "luxon": "^3.4.0",
     "ulid": "3.0.1"
   },
